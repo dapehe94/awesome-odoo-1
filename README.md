@@ -5,6 +5,9 @@ accounting, inventory, manufacturing, project management, and more.
 
 Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 
+Based on [desdelinux/awesome-odoo](https://github.com/desdelinux/awesome-odoo),
+distributed under [CC BY 4.0](LICENSE).
+
 ## Contents
 
 - [Documentation](#documentation)
@@ -313,7 +316,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 ## Contributing
 
 Your contributions are always welcome! Please take a look at the
-[contribution guidelines](https://github.com/desdelinux/awesome-odoo/blob/master/CONTRIBUTING.md)
+[contribution guidelines](https://github.com/weinni2000/awesome-odoo/blob/main/CONTRIBUTING.md)
 first.
 
 ---
